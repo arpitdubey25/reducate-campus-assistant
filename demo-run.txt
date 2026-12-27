@@ -1,0 +1,14 @@
+Document: 42 pages, 268 chunks
+Model: Qwen2.5-0.5B-Instruct GGUF Q4_K_M (local, 0.5B)
+
+Q: How many credits is Linear Algebra and Calculus?
+A: Linear Algebra and Calculus has 4 credits.
+Source: page 4 -> B.E. (ARTIFICIAL INTELLIGENCE AND DATA SCIENCE) 4 | P a g e Chaitanya Bharathi Institute Of Technology (A) 22MTC01 LINEAR ALGEBRA & CALCULUS Instruction 3 L+1T Hours per week Duration of SEE 3 Hours SEE 60 Marks CIE 40 Marks Credits 4 Course Objectives: This course aims to 1. To discuss Physical int
+Match score 0.323, time 4.566s
+
+Document: 42 pages, 268 chunks
+Model: Qwen2.5-0.5B-Instruct GGUF Q4_K_M (local, 0.5B)
+
+Q: What is the hostel fee for first year students?
+A: I could not find this in the document, so I will not guess.
+Match score 0.097, time 0.003s
